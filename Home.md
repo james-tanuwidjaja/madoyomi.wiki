@@ -16,3 +16,5 @@ Madoyomi ships with no extensions and no content. You add the extension repos yo
 - [Download the latest version](https://github.com/james-tanuwidjaja/madoyomi/releases/latest)
 - [Questions and ideas: Discussions](https://github.com/james-tanuwidjaja/madoyomi/discussions)
 - [Bug reports and feature requests: Issues](https://github.com/james-tanuwidjaja/madoyomi/issues)
+- [Contributing: building, testing and pull requests](https://github.com/james-tanuwidjaja/madoyomi/blob/main/CONTRIBUTING.md)
+- [Reporting a security problem](https://github.com/james-tanuwidjaja/madoyomi/blob/main/SECURITY.md)
