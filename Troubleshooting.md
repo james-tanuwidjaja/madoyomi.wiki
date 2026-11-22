@@ -24,3 +24,5 @@ If your downloads folder is on a drive that's unplugged, downloads wait for it i
 2. [Open a bug report](https://github.com/james-tanuwidjaja/madoyomi/issues/new/choose), fill in the form and attach the zip.
 
 Please don't include links to extension repos or copyrighted content. For questions, use [Discussions → Q&A](https://github.com/james-tanuwidjaja/madoyomi/discussions/categories/q-a).
+
+Found a security problem? Don't open an issue: report it privately as described in [SECURITY.md](https://github.com/james-tanuwidjaja/madoyomi/blob/main/SECURITY.md).
